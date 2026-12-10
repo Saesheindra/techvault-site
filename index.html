@@ -220,12 +220,12 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
       <figure>
         <div class="ba">
           <div class="chrome"><i></i><i></i><i></i><span>kedaikopiaman.com</span></div>
-          <div class="stage" id="stage" style="--pos:22%">
+          <div class="stage" id="stage" style="--pos:72%">
             <img src="assets/old-site.jpg" alt="An outdated kopitiam website with cluttered layout and no clear way to order">
             <img class="after" src="assets/new-site.jpg" alt="The same kopitiam rebuilt as a clean modern site with a WhatsApp order button">
             <span class="tagpill l">Before</span><span class="tagpill r">After</span>
             <div class="handle"><b><i data-lucide="move-horizontal"></i></b></div>
-            <input type="range" min="0" max="100" value="22" id="slider" aria-label="Compare the old and new website">
+            <input type="range" min="0" max="100" value="72" id="slider" aria-label="Compare the old and new website">
           </div>
         </div>
         <figcaption class="ba-note">Drag to compare. Example rebuild for a sample business.</figcaption>
@@ -428,7 +428,7 @@ function setPos(v){stage.style.setProperty('--pos',v+'%');slider.value=v;}
 slider.addEventListener('input',function(){setPos(slider.value)});
 var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!reduce){
-  var start=null,from=22,to=62,dur=1600,touched=false;
+  var start=null,from=72,to=30,dur=1800,touched=false;
   slider.addEventListener('pointerdown',function(){touched=true});
   setTimeout(function(){requestAnimationFrame(function step(t){
     if(touched)return; if(!start)start=t;
@@ -436,7 +436,7 @@ if(!reduce){
     setPos((from+(to-from)*e).toFixed(1));
     if(k<1)requestAnimationFrame(step);
   })},700);
-} else { setPos(55); }
+} else { setPos(30); }
 
 // showreel: play when visible, respect reduced motion
 var reel=document.getElementById('reel');
