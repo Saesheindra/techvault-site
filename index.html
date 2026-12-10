@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TechVault | Websites, SEO and customer growth for small businesses</title>
+<title>TechVault | Websites live in 24 hours, with SEO and WhatsApp enquiries</title>
 <meta name="description" content="TechVault designs fast, modern websites for small businesses, plus SEO, Google Business Profile setup, QR menus that bring diners back, and 3D walkthroughs. See a free homepage concept before you pay.">
 <meta property="og:title" content="TechVault | Websites that turn searches into customers">
 <meta property="og:description" content="Modern websites, SEO and customer-return systems for small businesses. Get a free homepage concept first.">
@@ -50,6 +50,9 @@ header{position:sticky;top:0;z-index:30;background:rgba(27,26,26,.82);backdrop-f
 .hero h1{font-size:clamp(2.6rem,6vw,5.2rem);line-height:.98;letter-spacing:-.045em;font-weight:700;max-width:13ch}
 .hero p.lede{color:var(--muted);font-size:clamp(1.05rem,1.4vw,1.25rem);max-width:42ch;margin:26px 0 34px}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.usp{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;margin:-12px 0 32px;font-size:15px;font-weight:600}
+.usp li{display:flex;align-items:center;gap:8px}
+.usp svg{width:18px;height:18px;color:var(--signal)}
 .hero .assure{margin-top:26px;font-size:14px;color:var(--muted)}
 
 /* before / after */
@@ -101,11 +104,13 @@ section{padding:110px 0}
 .case .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s ease}
 .case a.shot:hover img{transform:scale(1.03)}
 .case .meta{padding-top:16px}
-.case .tag{display:inline-block;font-size:12.5px;font-weight:600;color:var(--signal);border:1px solid var(--signal);border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.case .tag{display:inline-block;font-size:12.5px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.case .tag.real{color:var(--signal);border-color:var(--signal)}
+.case p.sub{color:var(--cream);opacity:.75;font-size:14.5px;margin-top:2px}
 .case h3{font-size:21px;letter-spacing:-.02em}
 .case p{color:var(--muted);font-size:15.5px;max-width:52ch;margin-top:4px}
 .case .visit{display:inline-block;margin-top:10px;color:var(--signal);font-weight:600;font-size:15px;text-decoration:none;border-bottom:1.5px solid currentColor}
-@media (min-width:900px){.work{grid-template-columns:1fr 1fr;gap:40px 28px}.case.wide{grid-column:span 2;display:grid;grid-template-columns:1.6fr 1fr;gap:36px;align-items:center}.case.wide .meta{padding-top:0}.case.wide h3{font-size:28px}}
+@media (min-width:900px){.work{grid-template-columns:repeat(3,1fr);gap:44px 24px}.case.wide{grid-column:span 3;display:grid;grid-template-columns:1.6fr 1fr;gap:36px;align-items:center}.case.wide .meta{padding-top:0}.case.wide h3{font-size:28px}}
 
 /* concept offer */
 .offer{background:var(--cream);color:var(--char);border-radius:var(--r-lg);padding:clamp(36px,6vw,80px)}
@@ -159,8 +164,9 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
   .t-web{grid-column:span 4;grid-row:span 2}
   .t-seo{grid-column:span 2}
   .t-gbp{grid-column:span 2}
-  .t-qr{grid-column:span 3}
-  .t-3d{grid-column:span 3}
+  .t-qr{grid-column:span 2}
+  .t-li{grid-column:span 2}
+  .t-3d{grid-column:span 2}
   .steps{grid-template-columns:repeat(3,1fr)}
   .contact{grid-template-columns:1fr 1fr}
   .foot{grid-template-columns:1fr auto}
@@ -189,8 +195,9 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
   <div class="wrap hero">
     <div class="hero-grid">
       <div>
-        <h1>Websites that turn searches into customers.</h1>
-        <p class="lede">TechVault rebuilds tired websites, gets small businesses found on Google, and sets up simple systems that bring customers back. You see your new homepage before you pay anything.</p>
+        <h1>Your website, live in 24 hours.</h1>
+        <p class="lede">Online around the clock, set up for Google search, and built so customers contact you on WhatsApp in one tap. See your new homepage free before you pay anything.</p>
+        <ul class="usp"><li><i data-lucide="zap"></i>Live in 24 hours</li><li><i data-lucide="search-check"></i>SEO set up</li><li><i data-lucide="message-circle"></i>Customers contact you</li></ul>
         <div class="actions">
           <a class="btn btn-signal" href="#contact">Get a free homepage concept</a>
           <a class="btn btn-ghost" href="https://wa.me/60129758924?text=Hi%20TechVault%2C%20I%27d%20like%20a%20free%20homepage%20concept" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Chat on WhatsApp</a>
@@ -233,6 +240,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
             <li><i data-lucide="check"></i>One-tap WhatsApp, call, booking and directions</li>
             <li><i data-lucide="check"></i>Your menu, services, prices and reviews, easy to update</li>
             <li><i data-lucide="check"></i>Hosting, domain and SSL set up for you</li>
+            <li><i data-lucide="check"></i>SEO basics done before launch, so Google can find you from day one</li>
           </ul>
         </article>
         <article class="tile t-seo">
@@ -251,6 +259,11 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
           <p>A live menu on every table. Guests opt in on WhatsApp for a treat on their next visit, and get a thank-you and return offer after they leave.</p>
           <div class="qr-mini"><i data-lucide="message-square-heart"></i><span>"Thanks for dining with us yesterday. Here's a free dessert for your next visit."</span></div>
         </article>
+        <article class="tile t-li">
+          <div class="ico"><i data-lucide="linkedin"></i></div>
+          <h3>LinkedIn for business</h3>
+          <p>Company page setup, profile makeovers for founders and teams, and branded posts and carousels that win B2B clients.</p>
+        </article>
         <article class="tile photo t-3d">
           <img src="assets/3d-living.jpg" alt="A realistic 3D render of a living room created from a floor plan" loading="lazy">
           <div class="cap"><h3>3D walkthroughs</h3><p>Turn a floor plan into a realistic walkthrough video for listings, renovations and interiors.</p></div>
@@ -262,33 +275,49 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
   <section id="work" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Our recent work.</h2>
-        <p>Websites we've designed and built for clients in Malaysia, from industrial engineering to land surveying, plus concepts we've designed.</p>
+        <h2>Work across industries.</h2>
+        <p>Real client websites, plus concepts showing what we'd build for your kind of business. Don't see your industry? We'll design a concept for it, free.</p>
       </div>
       <div class="work">
         <article class="case wide">
-          <a class="shot" href="https://carlzbrightservices.com/" target="_blank" rel="noopener"><img src="assets/work/carlz.jpg" alt="Carlz Bright Services homepage" loading="lazy"></a>
-          <div class="meta"><h3>Carlz Bright Services</h3><p>Generator maintenance and engine overhaul, Klang. Multi-page company site with services, projects and quote requests.</p><a class="visit" href="https://carlzbrightservices.com/" target="_blank" rel="noopener">Visit the live site</a></div>
+          <a class="shot" href="https://carlzbrightservices.com/" target="_blank" rel="noopener"><img src="assets/work/carlz.jpg" alt="Construction and engineering company homepage" loading="lazy"></a>
+          <div class="meta"><span class="tag real">Client project</span><h3>Construction and engineering</h3><p class="sub">Carlz Bright Services, Klang</p><p>Multi-page company site with services, projects and quote requests, live on its own domain.</p><a class="visit" href="https://carlzbrightservices.com/" target="_blank" rel="noopener">Visit the live site</a></div>
         </article>
         <article class="case">
-          <div class="shot"><img src="assets/work/logan.jpg" alt="LOGAN land surveying website services section" loading="lazy"></div>
-          <div class="meta"><h3>LOGAN</h3><p>Land surveying and geomatics, Kuala Lumpur. Company website with service pages, projects and drone video.</p></div>
+          <div class="shot"><img src="assets/work/logan.jpg" alt="Land surveying company website" loading="lazy"></div>
+          <div class="meta"><span class="tag real">Client project</span><h3>Land surveying and geomatics</h3><p class="sub">LOGAN, Kuala Lumpur</p><p>Company website with service pages, project showcase and drone video.</p></div>
         </article>
         <article class="case">
-          <div class="shot"><img src="assets/work/aeq.jpg" alt="AEQ Safety website homepage" loading="lazy"></div>
-          <div class="meta"><h3>AEQ Safety</h3><p>Safety training and consultancy. Multi-page site covering training, consultancy, assessments and events.</p></div>
+          <div class="shot"><img src="assets/work/aeq.jpg" alt="Safety training company website" loading="lazy"></div>
+          <div class="meta"><span class="tag real">Client project</span><h3>Safety training and consultancy</h3><p class="sub">AEQ Safety</p><p>Multi-page site for training courses, consultancy, assessments and events.</p></div>
         </article>
         <article class="case">
-          <div class="shot"><img src="assets/work/qmsphere.jpg" alt="QMSphere Solutions website homepage" loading="lazy"></div>
-          <div class="meta"><h3>QMSphere Solutions</h3><p>Document and ISO consulting for SMEs. Single-page site built to turn visitors into enquiries.</p></div>
+          <div class="shot"><img src="assets/work/qmsphere.jpg" alt="Consulting firm website" loading="lazy"></div>
+          <div class="meta"><span class="tag real">Client project</span><h3>Business and ISO consulting</h3><p class="sub">QMSphere Solutions</p><p>Single-page site built to turn visitors into enquiries.</p></div>
         </article>
         <article class="case">
-          <div class="shot"><img src="assets/work/lorry.jpg" alt="Concept homepage for a Port Klang lorry transport company" loading="lazy"></div>
-          <div class="meta"><span class="tag">Concept</span><h3>Lorry transport, Port Klang</h3><p>Homepage concept for a haulage company, with a 3D scroll effect through the fleet, a coverage map and a quote form.</p></div>
+          <div class="shot"><img src="assets/work/lorry.jpg" alt="Transportation and logistics homepage concept" loading="lazy"></div>
+          <div class="meta"><span class="tag">Concept</span><h3>Transportation and logistics</h3><p class="sub">Port Klang</p><p>Haulage homepage with a 3D scroll through the fleet, a coverage map and a quote form.</p></div>
         </article>
-        <article class="case wide">
-          <div class="shot"><img src="assets/3d-living.jpg" alt="3D render of a living room made from a floor plan" loading="lazy"></div>
-          <div class="meta"><h3>TechVault 3D</h3><p>Floor plans turned into realistic 3D walkthroughs for property and interior projects.</p></div>
+        <article class="case">
+          <div class="shot"><img src="assets/work/restaurant.jpg" alt="Restaurant and cafe homepage concept" loading="lazy"></div>
+          <div class="meta"><span class="tag">Concept</span><h3>Restaurants and cafes</h3><p class="sub">Kopitiam</p><p>Menu, opening hours and one-tap WhatsApp ordering, with directions built in.</p></div>
+        </article>
+        <article class="case">
+          <div class="shot"><img src="assets/work/clinic.jpg" alt="Clinic homepage concept" loading="lazy"></div>
+          <div class="meta"><span class="tag">Concept</span><h3>Clinics and healthcare</h3><p class="sub">Family clinic</p><p>Services, doctors and opening hours, with appointment booking on WhatsApp.</p></div>
+        </article>
+        <article class="case">
+          <div class="shot"><img src="assets/work/workshop.jpg" alt="Car workshop homepage concept" loading="lazy"></div>
+          <div class="meta"><span class="tag">Concept</span><h3>Car workshops</h3><p class="sub">Panel workshop</p><p>Servicing and insurance claims, with booking and Google reviews up front.</p></div>
+        </article>
+        <article class="case">
+          <div class="shot"><img src="assets/work/salon.jpg" alt="Beauty salon homepage concept" loading="lazy"></div>
+          <div class="meta"><span class="tag">Concept</span><h3>Beauty and salons</h3><p class="sub">Hair and beauty studio</p><p>Treatments, prices and gallery, with online booking in under a minute.</p></div>
+        </article>
+        <article class="case">
+          <div class="shot"><img src="assets/3d-living.jpg" alt="3D living room render from a floor plan" loading="lazy"></div>
+          <div class="meta"><span class="tag">Our service</span><h3>Property and interiors</h3><p class="sub">TechVault 3D</p><p>Floor plans turned into realistic 3D walkthroughs for listings, renovations and interior design.</p></div>
         </article>
       </div>
     </div>
@@ -302,7 +331,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
         <div class="steps">
           <div class="step"><div class="n">Step 1</div><h3>Free concept</h3><p>We study your business and competitors, then send a homepage design within two to three working days.</p></div>
           <div class="step"><div class="n">Step 2</div><h3>Build and refine</h3><p>Happy with it? We build the full site with your content and photos, and refine it together with you.</p></div>
-          <div class="step"><div class="n">Step 3</div><h3>Launch and grow</h3><p>We put it live on your domain, connect Google, and keep improving it with SEO and customer follow-ups.</p></div>
+          <div class="step"><div class="n">Step 3</div><h3>Live in 24 hours</h3><p>Once you approve, your site goes live on your domain within 24 hours, with SEO and Google set up and WhatsApp ready for enquiries.</p></div>
         </div>
         <a class="btn btn-signal" href="#contact">Request my free concept</a>
       </div>
@@ -312,7 +341,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
   <section style="padding-top:0">
     <div class="wrap">
       <div class="sec-head"><h2>Built for businesses people search for every day.</h2><p>If customers look you up before they visit, call or book, we can help.</p></div>
-      <div class="chips"><span>Restaurants and cafes</span><span>Clinics and dentists</span><span>Car workshops</span><span>Homestays and hotels</span><span>Tuition centres</span><span>Salons and spas</span><span>Contractors and renovation</span><span>Car rental</span><span>Retail and online shops</span><span>Property and interiors</span></div>
+      <div class="chips"><span>Restaurants and cafes</span><span>Clinics and dentists</span><span>Car workshops</span><span>Homestays and hotels</span><span>Tuition centres</span><span>Salons and spas</span><span>Contractors and renovation</span><span>Car rental</span><span>Transportation and logistics</span><span>Land surveying</span><span>Construction and engineering</span><span>Retail and online shops</span><span>Property and interiors</span></div>
     </div>
   </section>
 
@@ -324,7 +353,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
         <details><summary>Do I need a website already?</summary><p>No. We build new sites from scratch and rebuild outdated sites, free Google Sites pages and Facebook-only businesses.</p></details>
         <details><summary>Can I update the website myself?</summary><p>Yes. We set it up so you can change text, prices, photos and menus easily, and we're here if you'd rather we handle it.</p></details>
         <details><summary>Do you work with businesses outside Malaysia?</summary><p>Yes. We work fully online with businesses in Malaysia, Singapore, the UK and the US.</p></details>
-        <details><summary>How long does it take?</summary><p>The free concept usually takes two to three working days. Most websites go live within one to two weeks after you approve the design.</p></details>
+        <details><summary>How fast can my website go live?</summary><p>Within 24 hours of you approving the design and sending your details. It stays online 24 hours a day, with SEO set up and WhatsApp, call and directions buttons so customers can reach you straight away.</p></details>
+        <details><summary>Do you do LinkedIn too?</summary><p>Yes. We set up and refresh LinkedIn company pages and profiles, and create branded posts and carousels, on their own or alongside your website.</p></details>
       </div>
     </div>
   </section>
@@ -343,7 +373,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
         <label>Your name<input id="n" required autocomplete="name"></label>
         <label>Business name<input id="b" required autocomplete="organization"></label>
         <label>Current website or Facebook page (optional)<input id="w" inputmode="url"></label>
-        <label>What do you need?<select id="s"><option>New website</option><option>Website redesign</option><option>SEO and Google ranking</option><option>Google Business Profile</option><option>QR menu system</option><option>3D walkthrough</option><option>Not sure yet</option></select></label>
+        <label>What do you need?<select id="s"><option>New website</option><option>Website redesign</option><option>SEO and Google ranking</option><option>Google Business Profile</option><option>LinkedIn for business</option><option>QR menu system</option><option>3D walkthrough</option><option>Not sure yet</option></select></label>
         <label>Tell us a little about your business<textarea id="m"></textarea></label>
         <button class="btn btn-signal" type="submit"><i data-lucide="send"></i>Send on WhatsApp</button>
         <a href="#" id="em" class="alt">Prefer email? Send it by email instead</a>
