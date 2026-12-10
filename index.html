@@ -58,6 +58,8 @@ input,textarea,select{width:100%;background:var(--card);border:1px solid #374151
 textarea{min-height:120px}
 button{background:var(--accent);color:#0A0F1C;border:0;border-radius:12px;padding:16px;font:inherit;font-weight:800;cursor:pointer}
 footer{padding:36px 6vw;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-weight:800;padding:14px 18px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px #0006}
+.wa{background:#25D366;color:#fff}
 .reveal{opacity:0;transform:translateY(20px);transition:all .6s ease}.reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media (min-width:860px){.grid{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.2fr 1fr}.contact{grid-template-columns:1fr 1fr}}
@@ -74,7 +76,7 @@ footer{padding:36px 6vw;color:var(--muted);font-size:14px;border-top:1px solid v
   <div class="tag">Websites &middot; SEO &middot; Customer growth</div>
   <h1>A website that <em>wins you customers</em>, not just visitors.</h1>
   <p class="sub">TechVault builds fast, modern websites for small businesses, gets you found on Google, and sets up simple systems that bring customers back. See your new homepage before you pay anything.</p>
-  <a class="btn" href="#contact">Get a free homepage concept</a><a class="btn2" href="#services">See services</a>
+  <a class="btn" href="#contact">Get a free homepage concept</a><a class="btn2" href="https://wa.me/60129758924?text=Hi%20TechVault%2C%20I%27d%20like%20a%20free%20homepage%20concept" target="_blank" rel="noopener">Chat on WhatsApp</a>
 </div>
 
 <div class="trust">
@@ -147,8 +149,8 @@ footer{padding:36px 6vw;color:var(--muted);font-size:14px;border-top:1px solid v
   <div class="contact">
     <div>
       <h2>Get your free homepage concept</h2>
-      <p class="lead">Send us your business name, what you do and where you are. We usually reply within one working day.</p>
-      <p style="color:var(--muted)">Email: <a href="mailto:web24page@gmail.com" style="color:var(--accent)">web24page@gmail.com</a></p>
+      <p class="lead">Send us your business name, what you do and where you are. Message us on WhatsApp or email. We usually reply within one working day.</p>
+      <p style="color:var(--muted)">WhatsApp: <a href="https://wa.me/60129758924" target="_blank" rel="noopener" style="color:var(--accent)">+60 12-975 8924</a><br>Email: <a href="mailto:web24page@gmail.com" style="color:var(--accent)">web24page@gmail.com</a></p>
     </div>
     <form id="f">
       <input id="n" placeholder="Your name" required>
@@ -156,18 +158,20 @@ footer{padding:36px 6vw;color:var(--muted);font-size:14px;border-top:1px solid v
       <input id="w" placeholder="Current website or Facebook page (if any)">
       <select id="s"><option>New website</option><option>Website redesign</option><option>SEO and Google ranking</option><option>Google Business Profile</option><option>QR menu system</option><option>3D walkthrough</option><option>Not sure yet</option></select>
       <textarea id="m" placeholder="Tell us a little about your business"></textarea>
-      <button type="submit">Request my free concept</button>
+      <button type="submit" class="wa">Send on WhatsApp</button>
+      <a href="#" id="em" style="color:var(--muted);font-size:14px;text-align:center">or send by email instead</a>
     </form>
   </div>
 </section>
 
-<footer>&copy; 2026 TechVault. Websites, SEO and customer growth for small businesses. &middot; <a href="mailto:web24page@gmail.com">web24page@gmail.com</a></footer>
+<footer>&copy; 2026 TechVault. Websites, SEO and customer growth for small businesses. &middot; <a href="mailto:web24page@gmail.com">web24page@gmail.com</a> &middot; WhatsApp +60 12-975 8924</footer>
+<a class="fab" href="https://wa.me/60129758924?text=Hi%20TechVault%2C%20I%27d%20like%20to%20ask%20about%20a%20website" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">&#128172; WhatsApp</a>
 
 <script>
-document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
 var v=function(i){return document.getElementById(i).value};
-var body='Name: '+v('n')+'\nBusiness: '+v('b')+'\nWebsite: '+v('w')+'\nService: '+v('s')+'\n\n'+v('m');
-location.href='mailto:web24page@gmail.com?subject='+encodeURIComponent('Free concept request: '+v('b'))+'&body='+encodeURIComponent(body);});
+var msg=function(){return 'Hi TechVault, I would like a free homepage concept.\nName: '+v('n')+'\nBusiness: '+v('b')+'\nWebsite: '+v('w')+'\nService: '+v('s')+'\n'+v('m')};
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();window.open('https://wa.me/60129758924?text='+encodeURIComponent(msg()),'_blank');});
+document.getElementById('em').addEventListener('click',function(e){e.preventDefault();location.href='mailto:web24page@gmail.com?subject='+encodeURIComponent('Free concept request: '+v('b'))+'&body='+encodeURIComponent(msg());});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 </script>
