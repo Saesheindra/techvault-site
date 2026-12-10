@@ -95,6 +95,17 @@ section{padding:110px 0}
 .qr-mini{margin-top:22px;display:flex;gap:12px;align-items:center;background:var(--char-3);border-radius:var(--r-sm);padding:14px 16px;font-size:14px}
 .qr-mini svg{width:36px;height:36px;flex:none;color:var(--cream)}
 
+/* work */
+.work{display:grid;grid-template-columns:1fr;gap:28px}
+.case .shot{display:block;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line);background:var(--char-2);aspect-ratio:16/10}
+.case .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s ease}
+.case a.shot:hover img{transform:scale(1.03)}
+.case .meta{padding-top:16px}
+.case h3{font-size:21px;letter-spacing:-.02em}
+.case p{color:var(--muted);font-size:15.5px;max-width:52ch;margin-top:4px}
+.case .visit{display:inline-block;margin-top:10px;color:var(--signal);font-weight:600;font-size:15px;text-decoration:none;border-bottom:1.5px solid currentColor}
+@media (min-width:900px){.work{grid-template-columns:1fr 1fr;gap:40px 28px}.case.wide{grid-column:span 2;display:grid;grid-template-columns:1.6fr 1fr;gap:36px;align-items:center}.case.wide .meta{padding-top:0}.case.wide h3{font-size:28px}}
+
 /* concept offer */
 .offer{background:var(--cream);color:var(--char);border-radius:var(--r-lg);padding:clamp(36px,6vw,80px)}
 .offer h2{font-size:clamp(2.1rem,4.6vw,4rem);line-height:1;letter-spacing:-.045em;font-weight:700;max-width:16ch}
@@ -168,7 +179,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="TechVault home"><img class="m" src="assets/mark.png" alt=""><img class="w" src="assets/wordmark.png" alt="TechVault"></a>
-    <nav aria-label="Main"><a href="#services">Services</a><a href="#concept">Free concept</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#concept">Free concept</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
     <a class="btn btn-signal btn-sm" href="#contact">Get a free concept</a>
   </div>
 </header>
@@ -242,6 +253,37 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
         <article class="tile photo t-3d">
           <img src="assets/3d-living.jpg" alt="A realistic 3D render of a living room created from a floor plan" loading="lazy">
           <div class="cap"><h3>3D walkthroughs</h3><p>Turn a floor plan into a realistic walkthrough video for listings, renovations and interiors.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Recent work for real businesses.</h2>
+        <p>Websites we've designed and built for clients in Malaysia, from industrial engineering to land surveying.</p>
+      </div>
+      <div class="work">
+        <article class="case wide">
+          <a class="shot" href="https://carlzbrightservices.com/" target="_blank" rel="noopener"><img src="assets/work/carlz.jpg" alt="Carlz Bright Services homepage" loading="lazy"></a>
+          <div class="meta"><h3>Carlz Bright Services</h3><p>Generator maintenance and engine overhaul, Klang. Multi-page company site with services, projects and quote requests.</p><a class="visit" href="https://carlzbrightservices.com/" target="_blank" rel="noopener">Visit the live site</a></div>
+        </article>
+        <article class="case">
+          <div class="shot"><img src="assets/work/logan.jpg" alt="LOGAN land surveying website services section" loading="lazy"></div>
+          <div class="meta"><h3>LOGAN</h3><p>Land surveying and geomatics, Kuala Lumpur. Company website with service pages, projects and drone video.</p></div>
+        </article>
+        <article class="case">
+          <div class="shot"><img src="assets/work/aeq.jpg" alt="AEQ Safety website homepage" loading="lazy"></div>
+          <div class="meta"><h3>AEQ Safety</h3><p>Safety training and consultancy. Multi-page site covering training, consultancy, assessments and events.</p></div>
+        </article>
+        <article class="case">
+          <div class="shot"><img src="assets/work/qmsphere.jpg" alt="QMSphere Solutions website homepage" loading="lazy"></div>
+          <div class="meta"><h3>QMSphere Solutions</h3><p>Document and ISO consulting for SMEs. Single-page site built to turn visitors into enquiries.</p></div>
+        </article>
+        <article class="case">
+          <div class="shot"><img src="assets/3d-living.jpg" alt="3D render of a living room made from a floor plan" loading="lazy"></div>
+          <div class="meta"><h3>TechVault 3D</h3><p>Floor plans turned into realistic 3D walkthroughs for property and interior projects.</p></div>
         </article>
       </div>
     </div>
