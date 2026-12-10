@@ -3,177 +3,343 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TechVault | Websites, SEO and Customer Growth for Small Businesses</title>
-<meta name="description" content="TechVault designs fast, modern websites for small businesses, plus SEO, Google Business Profile setup, QR menus that bring diners back, and 3D walkthroughs. Get a free homepage concept for your business.">
-<meta property="og:title" content="TechVault | Websites, SEO and Customer Growth">
-<meta property="og:description" content="Modern websites, SEO and QR menu systems for small businesses. Get a free homepage concept first.">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>TechVault | Websites, SEO and customer growth for small businesses</title>
+<meta name="description" content="TechVault designs fast, modern websites for small businesses, plus SEO, Google Business Profile setup, QR menus that bring diners back, and 3D walkthroughs. See a free homepage concept before you pay.">
+<meta property="og:title" content="TechVault | Websites that turn searches into customers">
+<meta property="og:description" content="Modern websites, SEO and customer-return systems for small businesses. Get a free homepage concept first.">
+<meta property="og:image" content="assets/logo-full.png">
+<meta name="theme-color" content="#1B1A1A">
+<link rel="icon" href="assets/favicon.png">
+<!-- Geist typeface by Vercel (github.com/vercel/geist-font) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/style.css">
 <style>
+:root{
+  --char:#1B1A1A; --char-2:#232121; --char-3:#2C2928; --line:#3A3634;
+  --cream:#F4E7DA; --muted:#A99D92; --signal:#F04A00; --signal-ink:#1B1A1A;
+  --r-lg:28px; --r-md:18px; --r-sm:12px;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{overflow-x:clip;scroll-behavior:smooth}
-:root{--bg:#0A0F1C;--card:#111827;--line:#1F2937;--fg:#F3F4F6;--muted:#9CA3AF;--accent:#38BDF8;--accent2:#A78BFA}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--fg);font-size:17px;line-height:1.6}
+body{font-family:Geist,"Helvetica Neue",Arial,sans-serif;background:var(--char);color:var(--cream);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:#0A0F1Cee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.logo{font-weight:800;font-size:21px;letter-spacing:-.02em;text-decoration:none}.logo span{color:var(--accent)}
-nav a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:15px}
-nav a.cta{color:#0A0F1C;background:var(--accent);padding:10px 18px;border-radius:10px;font-weight:700}
-.hero{padding:110px 6vw 90px;background:radial-gradient(circle at 80% 20%,#38BDF833 0,transparent 40%),radial-gradient(circle at 10% 90%,#A78BFA22 0,transparent 40%)}
-.tag{display:inline-block;color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
-h1{font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1.04;letter-spacing:-.035em;font-weight:800;max-width:16ch}
-h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:var(--muted);font-size:20px;max-width:44ch;margin:24px 0 36px}
-.btn{display:inline-block;background:var(--accent);color:#0A0F1C;font-weight:700;padding:16px 28px;border-radius:12px;text-decoration:none;margin:0 12px 12px 0}
-.btn2{display:inline-block;border:1.5px solid #374151;color:var(--fg);font-weight:600;padding:15px 26px;border-radius:12px;text-decoration:none}
-.trust{display:flex;flex-wrap:wrap;gap:12px;padding:26px 6vw;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.trust div{background:var(--card);border:1px solid var(--line);padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600}
-section{padding:90px 6vw}
-h2{font-size:clamp(1.9rem,3.4vw,2.7rem);letter-spacing:-.025em;line-height:1.15;margin-bottom:14px}
-.lead{color:var(--muted);max-width:60ch;margin-bottom:40px}
-.grid{display:grid;grid-template-columns:1fr;gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
-.card h3{font-size:20px;margin:14px 0 8px}.card p{color:var(--muted);font-size:15.5px}
-.ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:#38BDF81f;color:var(--accent)}
-.offer{margin:0 6vw;border-radius:28px;padding:56px 6vw;background:linear-gradient(135deg,#0E7490,#6D28D9);text-align:center}
-.offer h2{max-width:22ch;margin:0 auto 14px}.offer p{max-width:56ch;margin:0 auto 28px;color:#E0F2FE}
-.offer .btn{background:#fff}
-.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
-.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-.step b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#0A0F1C;margin-bottom:12px}
-.step p{color:var(--muted);font-size:15.5px}
-.split{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
-.list{list-style:none}.list li{padding:12px 0 12px 32px;border-bottom:1px solid var(--line);position:relative;color:#D1D5DB}
-.list li:before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:800}
-.phone{max-width:300px;margin:0 auto;background:#000;border-radius:40px;padding:12px;box-shadow:0 30px 80px #38BDF833}
-.screen{background:#FFFDF8;color:#2A1A12;border-radius:30px;overflow:hidden}
-.screen .bar{background:#C2410C;color:#fff;padding:22px 18px 14px;font-weight:800}.screen .row{padding:12px 18px;border-bottom:1px solid #eee;font-size:14px}
-.screen .gift{margin:14px;padding:14px;border:1.5px dashed #C2410C;border-radius:12px;font-size:14px}
-.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:12px}
-.faq summary{font-weight:700;cursor:pointer}.faq p{color:var(--muted);margin-top:10px}
-.contact{display:grid;grid-template-columns:1fr;gap:30px}
-form{display:grid;gap:12px}
-input,textarea,select{width:100%;background:var(--card);border:1px solid #374151;color:var(--fg);border-radius:12px;padding:14px;font:inherit;font-size:16px}
-textarea{min-height:120px}
-button{background:var(--accent);color:#0A0F1C;border:0;border-radius:12px;padding:16px;font:inherit;font-weight:800;cursor:pointer}
-footer{padding:36px 6vw;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-.fab{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;font-weight:800;padding:14px 18px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px #0006}
-.wa{background:#25D366;color:#fff}
-.reveal{opacity:0;transform:translateY(20px);transition:all .6s ease}.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-@media (min-width:860px){.grid{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.2fr 1fr}.contact{grid-template-columns:1fr 1fr}}
-@media (max-width:859px){nav a:not(.cta){display:none}.hero{padding:70px 6vw 60px}.sub{font-size:18px}}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+
+/* nav */
+header{position:sticky;top:0;z-index:30;background:rgba(27,26,26,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img.m{height:30px;width:auto}
+.brand img.w{height:15px;width:auto}
+.nav nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--cream)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 16px/1 Geist,sans-serif;padding:16px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-signal{background:var(--signal);color:#fff}
+.btn-signal:hover{background:#ff5a12}
+.btn-ghost{border:1.5px solid var(--line);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--cream)}
+.btn-sm{padding:11px 18px;font-size:14px}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{padding:88px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,5.2rem);line-height:.98;letter-spacing:-.045em;font-weight:700;max-width:13ch}
+.hero p.lede{color:var(--muted);font-size:clamp(1.05rem,1.4vw,1.25rem);max-width:42ch;margin:26px 0 34px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero .assure{margin-top:26px;font-size:14px;color:var(--muted)}
+
+/* before / after */
+.ba{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);background:var(--char-2);box-shadow:0 40px 90px -30px rgba(240,74,0,.35)}
+.ba .chrome{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.ba .chrome i{width:10px;height:10px;border-radius:50%;background:var(--char-3)}
+.ba .chrome span{margin-left:10px}
+.stage{position:relative;aspect-ratio:16/10;user-select:none;touch-action:pan-y}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left}
+.stage .after{clip-path:inset(0 0 0 var(--pos,50%))}
+.handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:var(--signal);transform:translateX(-1px)}
+.handle b{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--signal);display:grid;place-items:center;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.handle b svg{width:22px;height:22px}
+.tagpill{position:absolute;top:14px;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:600;background:rgba(27,26,26,.8);color:var(--cream)}
+.tagpill.l{left:14px}.tagpill.r{right:14px;background:var(--signal);color:#fff}
+.stage input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba-note{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* swoosh divider, echoes the logo */
+.swoosh{display:block;width:100%;height:auto;margin:56px 0 0}
+
+/* sections */
+section{padding:110px 0}
+.sec-head{display:grid;grid-template-columns:1fr;gap:18px;margin-bottom:52px}
+.sec-head h2{font-size:clamp(2rem,3.8vw,3.2rem);line-height:1.02;letter-spacing:-.035em;font-weight:700;max-width:18ch}
+.sec-head p{color:var(--muted);max-width:52ch}
+
+/* bento */
+.bento{display:grid;grid-template-columns:1fr;gap:16px}
+.tile{background:var(--char-2);border:1px solid var(--line);border-radius:var(--r-md);padding:30px;position:relative;overflow:hidden}
+.tile h3{font-size:22px;letter-spacing:-.02em;margin:18px 0 8px}
+.tile p{color:var(--muted);font-size:15.5px;max-width:46ch}
+.tile .ico{width:44px;height:44px;border-radius:var(--r-sm);display:grid;place-items:center;background:var(--char-3);color:var(--signal)}
+.tile .ico svg{width:22px;height:22px}
+.tile ul{list-style:none;margin-top:18px;display:grid;gap:8px;font-size:15px}
+.tile ul li{display:flex;gap:10px;align-items:flex-start;color:var(--cream)}
+.tile ul li svg{width:18px;height:18px;flex:none;color:var(--signal);margin-top:3px}
+.tile.feature{background:linear-gradient(160deg,#2a1a12 0%,var(--char-2) 60%)}
+.tile.photo{padding:0;display:grid}
+.tile.photo img{width:100%;height:100%;object-fit:cover;min-height:240px}
+.tile.photo .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 30px;background:linear-gradient(transparent,rgba(27,26,26,.95) 45%)}
+.tile.photo .cap h3{margin-top:0}
+.qr-mini{margin-top:22px;display:flex;gap:12px;align-items:center;background:var(--char-3);border-radius:var(--r-sm);padding:14px 16px;font-size:14px}
+.qr-mini svg{width:36px;height:36px;flex:none;color:var(--cream)}
+
+/* concept offer */
+.offer{background:var(--cream);color:var(--char);border-radius:var(--r-lg);padding:clamp(36px,6vw,80px)}
+.offer h2{font-size:clamp(2.1rem,4.6vw,4rem);line-height:1;letter-spacing:-.045em;font-weight:700;max-width:16ch}
+.offer>p{color:#5E534B;font-size:1.15rem;max-width:50ch;margin:22px 0 46px}
+.steps{display:grid;grid-template-columns:1fr;gap:28px;border-top:1.5px solid #D8C7B6;padding-top:34px}
+.step .n{font-size:15px;font-weight:600;color:var(--signal)}
+.step h3{font-size:21px;letter-spacing:-.02em;margin:8px 0 6px}
+.step p{color:#5E534B;font-size:15.5px}
+.offer .btn{margin-top:44px}
+
+/* industries */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:15px;color:var(--cream)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:1fr;gap:12px}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-size:19px;font-weight:600;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--signal);font-size:24px;line-height:1;transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{color:var(--muted);margin-top:12px;max-width:62ch}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr;gap:48px}
+.contact h2{font-size:clamp(2rem,3.8vw,3.2rem);line-height:1.02;letter-spacing:-.035em;max-width:14ch}
+.contact .meta{margin-top:28px;display:grid;gap:12px;font-size:16px}
+.contact .meta a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream)}
+.contact .meta svg{width:20px;height:20px;color:var(--signal)}
+form{display:grid;gap:12px;background:var(--char-2);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px}
+label{font-size:14px;color:var(--muted);display:grid;gap:6px}
+input,select,textarea{width:100%;background:var(--char);border:1px solid var(--line);color:var(--cream);border-radius:var(--r-sm);padding:14px;font:16px Geist,sans-serif}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--signal)}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;margin-top:6px}
+.alt{font-size:14px;color:var(--muted);text-align:center}
+
+footer{border-top:1px solid var(--line);padding:56px 0 40px}
+.foot{display:grid;grid-template-columns:1fr;gap:28px;align-items:end}
+.foot img{height:110px;width:auto}
+.foot p{color:var(--muted);font-size:14px}
+
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;align-items:center;gap:8px;background:#25D366;color:#0b2b17;font-weight:700;padding:13px 18px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.fab svg{width:20px;height:20px}
+
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1fr 1.15fr}
+  .sec-head{grid-template-columns:1.1fr 1fr;align-items:end}
+  .bento{grid-template-columns:repeat(6,1fr)}
+  .t-web{grid-column:span 4;grid-row:span 2}
+  .t-seo{grid-column:span 2}
+  .t-gbp{grid-column:span 2}
+  .t-qr{grid-column:span 3}
+  .t-3d{grid-column:span 3}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .contact{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr auto}
+}
+@media (max-width:899px){
+  .nav nav{display:none}
+  .nav .btn{margin-left:auto}
+  .brand img.w{display:none}
+  .hero{padding-top:56px}
+  section{padding:80px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
+
 <header>
-  <a class="logo" href="#">Tech<span>Vault</span></a>
-  <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#qr">QR menus</a><a href="#faq">FAQ</a><a class="cta" href="#contact">Free concept</a></nav>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="TechVault home"><img class="m" src="assets/mark.png" alt=""><img class="w" src="assets/wordmark.png" alt="TechVault"></a>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#concept">Free concept</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-signal btn-sm" href="#contact">Get a free concept</a>
+  </div>
 </header>
 
-<div class="hero">
-  <div class="tag">Websites &middot; SEO &middot; Customer growth</div>
-  <h1>A website that <em>wins you customers</em>, not just visitors.</h1>
-  <p class="sub">TechVault builds fast, modern websites for small businesses, gets you found on Google, and sets up simple systems that bring customers back. See your new homepage before you pay anything.</p>
-  <a class="btn" href="#contact">Get a free homepage concept</a><a class="btn2" href="https://wa.me/60129758924?text=Hi%20TechVault%2C%20I%27d%20like%20a%20free%20homepage%20concept" target="_blank" rel="noopener">Chat on WhatsApp</a>
-</div>
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <h1>Websites that turn searches into customers.</h1>
+        <p class="lede">TechVault rebuilds tired websites, gets small businesses found on Google, and sets up simple systems that bring customers back. You see your new homepage before you pay anything.</p>
+        <div class="actions">
+          <a class="btn btn-signal" href="#contact">Get a free homepage concept</a>
+          <a class="btn btn-ghost" href="https://wa.me/60129758924?text=Hi%20TechVault%2C%20I%27d%20like%20a%20free%20homepage%20concept" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Chat on WhatsApp</a>
+        </div>
+        <p class="assure">Serving businesses in Malaysia, Singapore, the UK and the US.</p>
+      </div>
 
-<div class="trust">
-  <div>Free concept before you commit</div><div>Mobile-first design</div><div>WhatsApp and call buttons built in</div><div>Serving Malaysia, Singapore, UK and US</div>
-</div>
-
-<section id="services">
-  <h2>Everything you need to get found and get chosen</h2>
-  <p class="lead">Pick one service or combine them. Every project is shaped around your business and your budget.</p>
-  <div class="grid">
-    <div class="card reveal"><div class="ic">&#9635;</div><h3>New websites</h3><p>A clean, fast site with your services, prices or menu, reviews and location, plus one-tap WhatsApp, call and booking buttons.</p></div>
-    <div class="card reveal"><div class="ic">&#8635;</div><h3>Website redesigns</h3><p>Outdated site, a free Google Sites page or a dead link? We rebuild it to look modern, load fast and work properly on phones.</p></div>
-    <div class="card reveal"><div class="ic">&#9906;</div><h3>SEO and Google ranking</h3><p>Keyword research, on-page SEO, page speed and local search, so people searching for what you do in your area find you first.</p></div>
-    <div class="card reveal"><div class="ic">&#9733;</div><h3>Google Business Profile</h3><p>Set up and optimise your Google Maps listing with the right categories, photos, hours and a plan to collect more reviews.</p></div>
-    <div class="card reveal"><div class="ic">&#9783;</div><h3>QR menus that bring diners back</h3><p>For restaurants and cafes: a live menu on every table, with a WhatsApp opt-in so guests get a thank-you and a return offer after they leave.</p></div>
-    <div class="card reveal"><div class="ic">&#9651;</div><h3>3D walkthroughs</h3><p>Turn a floor plan into a realistic 3D walkthrough video for property listings, renovations and interior projects.</p></div>
-  </div>
-</section>
-
-<div class="offer reveal">
-  <h2>See your new homepage before you spend a cent</h2>
-  <p>Tell us your business name and what you do. We'll design a homepage concept for you, shown on desktop and mobile, so you can decide with your own eyes. No obligation.</p>
-  <a class="btn" href="#contact">Request my free concept</a>
-</div>
-
-<section id="how">
-  <h2>How it works</h2>
-  <p class="lead">Simple, clear and quick. Most websites usually go live within one to two weeks.</p>
-  <div class="steps">
-    <div class="step reveal"><b>1</b><h3>Free concept</h3><p>We study your business and competitors, then send you a homepage design made for you.</p></div>
-    <div class="step reveal"><b>2</b><h3>Build and refine</h3><p>Once you're happy, we build the full site with your content, photos and contact buttons, and refine it with you.</p></div>
-    <div class="step reveal"><b>3</b><h3>Launch and grow</h3><p>We put it live on your domain, connect Google, and help you keep improving with SEO and customer follow-ups.</p></div>
-  </div>
-</section>
-
-<section id="qr" style="background:#0D1424">
-  <div class="split">
-    <div>
-      <div class="tag">For restaurants and cafes</div>
-      <h2>Turn one-time diners into regulars</h2>
-      <p class="lead" style="margin-bottom:20px">A QR code on each table opens your live menu. Guests can opt in with their WhatsApp number for a treat on their next visit, and hear from you after they leave.</p>
-      <ul class="list">
-        <li>Update dishes and daily offers anytime, no reprinting</li>
-        <li>Build your own list of customers who agreed to hear from you</li>
-        <li>Automatic thank-you and return offer the day after their visit</li>
-        <li>Reminders for new dishes, festive sets and events</li>
-      </ul>
+      <figure>
+        <div class="ba">
+          <div class="chrome"><i></i><i></i><i></i><span>kedaikopiaman.com</span></div>
+          <div class="stage" id="stage" style="--pos:22%">
+            <img src="assets/old-site.jpg" alt="An outdated kopitiam website with cluttered layout and no clear way to order">
+            <img class="after" src="assets/new-site.jpg" alt="The same kopitiam rebuilt as a clean modern site with a WhatsApp order button">
+            <span class="tagpill l">Before</span><span class="tagpill r">After</span>
+            <div class="handle"><b><i data-lucide="move-horizontal"></i></b></div>
+            <input type="range" min="0" max="100" value="22" id="slider" aria-label="Compare the old and new website">
+          </div>
+        </div>
+        <figcaption class="ba-note">Drag to compare. Example rebuild for a sample business.</figcaption>
+      </figure>
     </div>
-    <div class="phone reveal"><div class="screen">
-      <div class="bar">Your Restaurant<br><small style="font-weight:500;opacity:.85">Table 7 &middot; Menu</small></div>
-      <div class="gift"><b>&#127873; Get a free dessert on your next visit</b><br>Leave your WhatsApp number and we'll send it after your meal.</div>
-      <div class="row"><b>Chef's special</b><br><small>Changes daily</small></div>
-      <div class="row"><b>House favourite</b><br><small>Our best seller</small></div>
-      <div class="row"><b>Dessert of the week</b><br><small>To finish</small></div>
-    </div></div>
   </div>
-</section>
 
-<section id="faq" class="faq">
-  <h2>Questions</h2>
-  <p class="lead">Can't find your answer? Just email us.</p>
-  <details><summary>How much does a website cost?</summary><p>It depends on what you need. We shape every project around your budget, from a simple one-page site to a full website with booking and online ordering. Ask for a free concept and we'll give you a clear quote with it.</p></details>
-  <details><summary>Do I need to have a website already?</summary><p>No. We build new sites from scratch, and we also rebuild outdated sites, free Google Sites pages and Facebook-only businesses.</p></details>
-  <details><summary>Can I update the website myself?</summary><p>Yes. We set it up so you can change text, prices, photos and menus easily, and we're here if you'd rather we handle it.</p></details>
-  <details><summary>Do you work with businesses outside Malaysia?</summary><p>Yes. We work fully online with businesses in Malaysia, Singapore, the UK and the US.</p></details>
-  <details><summary>How long does it take?</summary><p>The free concept usually takes two to three working days. Most websites go live within one to two weeks after you approve the design.</p></details>
-</section>
+  <svg class="swoosh" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 88 C 360 10, 1000 -6, 1440 52 L1440 70 C 1000 18, 380 30, 0 90 Z" fill="#F04A00"/></svg>
 
-<section id="contact">
-  <div class="contact">
-    <div>
-      <h2>Get your free homepage concept</h2>
-      <p class="lead">Send us your business name, what you do and where you are. Message us on WhatsApp or email. We usually reply within one working day.</p>
-      <p style="color:var(--muted)">WhatsApp: <a href="https://wa.me/60129758924" target="_blank" rel="noopener" style="color:var(--accent)">+60 12-975 8924</a><br>Email: <a href="mailto:web24page@gmail.com" style="color:var(--accent)">web24page@gmail.com</a></p>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Everything a small business needs to be found and chosen.</h2>
+        <p>Take one service or combine them. Every project is shaped around your business, your customers and your budget.</p>
+      </div>
+
+      <div class="bento">
+        <article class="tile feature t-web">
+          <div class="ico"><i data-lucide="monitor-smartphone"></i></div>
+          <h3>New websites and redesigns</h3>
+          <p>Fast, modern sites that look as good as your work and make it easy to get in touch. We rebuild outdated sites, free Google Sites pages and Facebook-only businesses.</p>
+          <ul>
+            <li><i data-lucide="check"></i>Designed for phones first, where most of your customers are</li>
+            <li><i data-lucide="check"></i>One-tap WhatsApp, call, booking and directions</li>
+            <li><i data-lucide="check"></i>Your menu, services, prices and reviews, easy to update</li>
+            <li><i data-lucide="check"></i>Hosting, domain and SSL set up for you</li>
+          </ul>
+        </article>
+        <article class="tile t-seo">
+          <div class="ico"><i data-lucide="search"></i></div>
+          <h3>SEO and Google ranking</h3>
+          <p>Keyword research, on-page SEO and page speed, so people searching for what you do find you first.</p>
+        </article>
+        <article class="tile t-gbp">
+          <div class="ico"><i data-lucide="map-pin"></i></div>
+          <h3>Google Business Profile</h3>
+          <p>Your Maps listing set up properly, with the right categories, photos and hours, and a plan for more reviews.</p>
+        </article>
+        <article class="tile t-qr">
+          <div class="ico"><i data-lucide="qr-code"></i></div>
+          <h3>QR menus that bring diners back</h3>
+          <p>A live menu on every table. Guests opt in on WhatsApp for a treat on their next visit, and get a thank-you and return offer after they leave.</p>
+          <div class="qr-mini"><i data-lucide="message-square-heart"></i><span>"Thanks for dining with us yesterday. Here's a free dessert for your next visit."</span></div>
+        </article>
+        <article class="tile photo t-3d">
+          <img src="assets/3d-living.jpg" alt="A realistic 3D render of a living room created from a floor plan" loading="lazy">
+          <div class="cap"><h3>3D walkthroughs</h3><p>Turn a floor plan into a realistic walkthrough video for listings, renovations and interiors.</p></div>
+        </article>
+      </div>
     </div>
-    <form id="f">
-      <input id="n" placeholder="Your name" required>
-      <input id="b" placeholder="Business name" required>
-      <input id="w" placeholder="Current website or Facebook page (if any)">
-      <select id="s"><option>New website</option><option>Website redesign</option><option>SEO and Google ranking</option><option>Google Business Profile</option><option>QR menu system</option><option>3D walkthrough</option><option>Not sure yet</option></select>
-      <textarea id="m" placeholder="Tell us a little about your business"></textarea>
-      <button type="submit" class="wa">Send on WhatsApp</button>
-      <a href="#" id="em" style="color:var(--muted);font-size:14px;text-align:center">or send by email instead</a>
-    </form>
+  </section>
+
+  <section id="concept" style="padding-top:0">
+    <div class="wrap">
+      <div class="offer">
+        <h2>See your new homepage before you spend a cent.</h2>
+        <p>Send us your business name and what you do. We'll design a homepage made for you, on desktop and mobile, so you can decide with your own eyes.</p>
+        <div class="steps">
+          <div class="step"><div class="n">Step 1</div><h3>Free concept</h3><p>We study your business and competitors, then send a homepage design within two to three working days.</p></div>
+          <div class="step"><div class="n">Step 2</div><h3>Build and refine</h3><p>Happy with it? We build the full site with your content and photos, and refine it together with you.</p></div>
+          <div class="step"><div class="n">Step 3</div><h3>Launch and grow</h3><p>We put it live on your domain, connect Google, and keep improving it with SEO and customer follow-ups.</p></div>
+        </div>
+        <a class="btn btn-signal" href="#contact">Request my free concept</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><h2>Built for businesses people search for every day.</h2><p>If customers look you up before they visit, call or book, we can help.</p></div>
+      <div class="chips"><span>Restaurants and cafes</span><span>Clinics and dentists</span><span>Car workshops</span><span>Homestays and hotels</span><span>Tuition centres</span><span>Salons and spas</span><span>Contractors and renovation</span><span>Car rental</span><span>Retail and online shops</span><span>Property and interiors</span></div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><h2>Questions, answered.</h2><p>Still unsure? Message us on WhatsApp and we'll reply in plain language.</p></div>
+      <div class="faq">
+        <details><summary>How much does a website cost?</summary><p>It depends on what you need, from a simple one-page site to a full website with booking or online ordering. We shape every project around your budget, and you'll get a clear quote together with your free concept.</p></details>
+        <details><summary>Do I need a website already?</summary><p>No. We build new sites from scratch and rebuild outdated sites, free Google Sites pages and Facebook-only businesses.</p></details>
+        <details><summary>Can I update the website myself?</summary><p>Yes. We set it up so you can change text, prices, photos and menus easily, and we're here if you'd rather we handle it.</p></details>
+        <details><summary>Do you work with businesses outside Malaysia?</summary><p>Yes. We work fully online with businesses in Malaysia, Singapore, the UK and the US.</p></details>
+        <details><summary>How long does it take?</summary><p>The free concept usually takes two to three working days. Most websites go live within one to two weeks after you approve the design.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap contact">
+      <div>
+        <h2>Get your free homepage concept.</h2>
+        <p style="color:var(--muted);margin-top:18px;max-width:40ch">Tell us about your business. We usually reply within one working day.</p>
+        <div class="meta">
+          <a href="https://wa.me/60129758924" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>+60 12-975 8924 on WhatsApp</a>
+          <a href="mailto:web24page@gmail.com"><i data-lucide="mail"></i>web24page@gmail.com</a>
+        </div>
+      </div>
+      <form id="f">
+        <label>Your name<input id="n" required autocomplete="name"></label>
+        <label>Business name<input id="b" required autocomplete="organization"></label>
+        <label>Current website or Facebook page (optional)<input id="w" inputmode="url"></label>
+        <label>What do you need?<select id="s"><option>New website</option><option>Website redesign</option><option>SEO and Google ranking</option><option>Google Business Profile</option><option>QR menu system</option><option>3D walkthrough</option><option>Not sure yet</option></select></label>
+        <label>Tell us a little about your business<textarea id="m"></textarea></label>
+        <button class="btn btn-signal" type="submit"><i data-lucide="send"></i>Send on WhatsApp</button>
+        <a href="#" id="em" class="alt">Prefer email? Send it by email instead</a>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/logo-full.png" alt="TechVault, established 2026">
+    <p>Websites, SEO and customer growth for small businesses.<br>&copy; 2026 TechVault &middot; <a href="mailto:web24page@gmail.com">web24page@gmail.com</a> &middot; WhatsApp +60 12-975 8924</p>
   </div>
-</section>
+</footer>
 
-<footer>&copy; 2026 TechVault. Websites, SEO and customer growth for small businesses. &middot; <a href="mailto:web24page@gmail.com">web24page@gmail.com</a> &middot; WhatsApp +60 12-975 8924</footer>
-<a class="fab" href="https://wa.me/60129758924?text=Hi%20TechVault%2C%20I%27d%20like%20to%20ask%20about%20a%20website" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">&#128172; WhatsApp</a>
+<a class="fab" href="https://wa.me/60129758924?text=Hi%20TechVault%2C%20I%27d%20like%20to%20ask%20about%20a%20website" target="_blank" rel="noopener" aria-label="Chat with TechVault on WhatsApp"><i data-lucide="message-circle"></i>WhatsApp</a>
 
+<!-- Lucide icons (github.com/lucide-icons/lucide) -->
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
 <script>
+if (window.lucide) lucide.createIcons();
+
+// before / after slider, with one gentle sweep on load
+var stage=document.getElementById('stage'), slider=document.getElementById('slider');
+function setPos(v){stage.style.setProperty('--pos',v+'%');slider.value=v;}
+slider.addEventListener('input',function(){setPos(slider.value)});
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){
+  var start=null,from=22,to=62,dur=1600,touched=false;
+  slider.addEventListener('pointerdown',function(){touched=true});
+  setTimeout(function(){requestAnimationFrame(function step(t){
+    if(touched)return; if(!start)start=t;
+    var k=Math.min(1,(t-start)/dur), e=1-Math.pow(1-k,3);
+    setPos((from+(to-from)*e).toFixed(1));
+    if(k<1)requestAnimationFrame(step);
+  })},700);
+} else { setPos(55); }
+
+// form goes to WhatsApp, email as fallback
 var v=function(i){return document.getElementById(i).value};
 var msg=function(){return 'Hi TechVault, I would like a free homepage concept.\nName: '+v('n')+'\nBusiness: '+v('b')+'\nWebsite: '+v('w')+'\nService: '+v('s')+'\n'+v('m')};
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();window.open('https://wa.me/60129758924?text='+encodeURIComponent(msg()),'_blank');});
 document.getElementById('em').addEventListener('click',function(e){e.preventDefault();location.href='mailto:web24page@gmail.com?subject='+encodeURIComponent('Free concept request: '+v('b'))+'&body='+encodeURIComponent(msg());});
-var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
-document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 </script>
 </body>
 </html>
