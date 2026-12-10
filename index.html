@@ -98,6 +98,18 @@ section{padding:110px 0}
 .qr-mini{margin-top:22px;display:flex;gap:12px;align-items:center;background:var(--char-3);border-radius:var(--r-sm);padding:14px 16px;font-size:14px}
 .qr-mini svg{width:36px;height:36px;flex:none;color:var(--cream)}
 
+/* reel */
+.reel{display:grid;grid-template-columns:1fr;gap:32px;align-items:center;margin-bottom:72px}
+.reel-copy h3{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.05;letter-spacing:-.035em}
+.reel-copy p{color:var(--muted);margin:16px 0 28px;max-width:42ch}
+.reel-copy .actions{display:flex;flex-wrap:wrap;gap:12px}
+.reel-frame{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);background:var(--char-2);box-shadow:0 40px 90px -30px rgba(240,74,0,.35)}
+.reel-frame .chrome{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.reel-frame .chrome i{width:10px;height:10px;border-radius:50%;background:var(--char-3)}
+.reel-frame .chrome span{margin-left:10px}
+.reel-frame video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#111}
+@media (min-width:900px){.reel{grid-template-columns:.8fr 1.5fr;gap:56px}}
+
 /* work */
 .work{display:grid;grid-template-columns:1fr;gap:28px}
 .case .shot{display:block;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--line);background:var(--char-2);aspect-ratio:16/10}
@@ -278,6 +290,20 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
         <h2>Work across industries.</h2>
         <p>Real client websites, plus concepts showing what we'd build for your kind of business. Don't see your industry? We'll design a concept for it, free.</p>
       </div>
+      <div class="reel">
+        <div class="reel-copy">
+          <h3>Want a website like this?</h3>
+          <p>Smooth scrolling, sharp photos and content that flows, built for your business and live in 24 hours. This is a site we built for a land surveying firm.</p>
+          <div class="actions">
+            <a class="btn btn-signal" href="#contact">Get a free homepage concept</a>
+            <a class="btn btn-ghost" href="https://wa.me/60129758924?text=Hi%20TechVault%2C%20I%20want%20a%20website%20like%20the%20one%20in%20your%20video." target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp us</a>
+          </div>
+        </div>
+        <div class="reel-frame">
+          <div class="chrome"><i></i><i></i><i></i><span>Land surveying website, scroll preview</span></div>
+          <video id="reel" src="assets/work/showreel.mp4" poster="assets/work/showreel.jpg" muted loop playsinline preload="metadata" aria-label="Video scrolling through a land surveying company website built by TechVault"></video>
+        </div>
+      </div>
       <div class="work">
         <article class="case wide">
           <a class="shot" href="https://carlzbrightservices.com/" target="_blank" rel="noopener"><img src="assets/work/carlz.jpg" alt="Construction and engineering company homepage" loading="lazy"></a>
@@ -411,6 +437,13 @@ if(!reduce){
     if(k<1)requestAnimationFrame(step);
   })},700);
 } else { setPos(55); }
+
+// showreel: play when visible, respect reduced motion
+var reel=document.getElementById('reel');
+if(reel){
+  if(reduce){reel.controls=true;}
+  else if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=reel.play();if(p&&p.catch)p.catch(function(){reel.controls=true;});}else reel.pause();});},{threshold:.35}).observe(reel);}
+}
 
 // form goes to WhatsApp, email as fallback
 var v=function(i){return document.getElementById(i).value};
