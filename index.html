@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TechVault | Websites, SEO and Customer Growth for Small Businesses</title>
+<meta name="description" content="TechVault designs fast, modern websites for small businesses, plus SEO, Google Business Profile setup, QR menus that bring diners back, and 3D walkthroughs. Get a free homepage concept for your business.">
+<meta property="og:title" content="TechVault | Websites, SEO and Customer Growth">
+<meta property="og:description" content="Modern websites, SEO and QR menu systems for small businesses. Get a free homepage concept first.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+:root{--bg:#0A0F1C;--card:#111827;--line:#1F2937;--fg:#F3F4F6;--muted:#9CA3AF;--accent:#38BDF8;--accent2:#A78BFA}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--fg);font-size:17px;line-height:1.6}
+a{color:inherit}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:#0A0F1Cee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:21px;letter-spacing:-.02em;text-decoration:none}.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:15px}
+nav a.cta{color:#0A0F1C;background:var(--accent);padding:10px 18px;border-radius:10px;font-weight:700}
+.hero{padding:110px 6vw 90px;background:radial-gradient(circle at 80% 20%,#38BDF833 0,transparent 40%),radial-gradient(circle at 10% 90%,#A78BFA22 0,transparent 40%)}
+.tag{display:inline-block;color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1.04;letter-spacing:-.035em;font-weight:800;max-width:16ch}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:20px;max-width:44ch;margin:24px 0 36px}
+.btn{display:inline-block;background:var(--accent);color:#0A0F1C;font-weight:700;padding:16px 28px;border-radius:12px;text-decoration:none;margin:0 12px 12px 0}
+.btn2{display:inline-block;border:1.5px solid #374151;color:var(--fg);font-weight:600;padding:15px 26px;border-radius:12px;text-decoration:none}
+.trust{display:flex;flex-wrap:wrap;gap:12px;padding:26px 6vw;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust div{background:var(--card);border:1px solid var(--line);padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600}
+section{padding:90px 6vw}
+h2{font-size:clamp(1.9rem,3.4vw,2.7rem);letter-spacing:-.025em;line-height:1.15;margin-bottom:14px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.card h3{font-size:20px;margin:14px 0 8px}.card p{color:var(--muted);font-size:15.5px}
+.ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:#38BDF81f;color:var(--accent)}
+.offer{margin:0 6vw;border-radius:28px;padding:56px 6vw;background:linear-gradient(135deg,#0E7490,#6D28D9);text-align:center}
+.offer h2{max-width:22ch;margin:0 auto 14px}.offer p{max-width:56ch;margin:0 auto 28px;color:#E0F2FE}
+.offer .btn{background:#fff}
+.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.step b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#0A0F1C;margin-bottom:12px}
+.step p{color:var(--muted);font-size:15.5px}
+.split{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+.list{list-style:none}.list li{padding:12px 0 12px 32px;border-bottom:1px solid var(--line);position:relative;color:#D1D5DB}
+.list li:before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:800}
+.phone{max-width:300px;margin:0 auto;background:#000;border-radius:40px;padding:12px;box-shadow:0 30px 80px #38BDF833}
+.screen{background:#FFFDF8;color:#2A1A12;border-radius:30px;overflow:hidden}
+.screen .bar{background:#C2410C;color:#fff;padding:22px 18px 14px;font-weight:800}.screen .row{padding:12px 18px;border-bottom:1px solid #eee;font-size:14px}
+.screen .gift{margin:14px;padding:14px;border:1.5px dashed #C2410C;border-radius:12px;font-size:14px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:12px}
+.faq summary{font-weight:700;cursor:pointer}.faq p{color:var(--muted);margin-top:10px}
+.contact{display:grid;grid-template-columns:1fr;gap:30px}
+form{display:grid;gap:12px}
+input,textarea,select{width:100%;background:var(--card);border:1px solid #374151;color:var(--fg);border-radius:12px;padding:14px;font:inherit;font-size:16px}
+textarea{min-height:120px}
+button{background:var(--accent);color:#0A0F1C;border:0;border-radius:12px;padding:16px;font:inherit;font-weight:800;cursor:pointer}
+footer{padding:36px 6vw;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(20px);transition:all .6s ease}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (min-width:860px){.grid{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.2fr 1fr}.contact{grid-template-columns:1fr 1fr}}
+@media (max-width:859px){nav a:not(.cta){display:none}.hero{padding:70px 6vw 60px}.sub{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#">Tech<span>Vault</span></a>
+  <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#qr">QR menus</a><a href="#faq">FAQ</a><a class="cta" href="#contact">Free concept</a></nav>
+</header>
+
+<div class="hero">
+  <div class="tag">Websites &middot; SEO &middot; Customer growth</div>
+  <h1>A website that <em>wins you customers</em>, not just visitors.</h1>
+  <p class="sub">TechVault builds fast, modern websites for small businesses, gets you found on Google, and sets up simple systems that bring customers back. See your new homepage before you pay anything.</p>
+  <a class="btn" href="#contact">Get a free homepage concept</a><a class="btn2" href="#services">See services</a>
+</div>
+
+<div class="trust">
+  <div>Free concept before you commit</div><div>Mobile-first design</div><div>WhatsApp and call buttons built in</div><div>Serving Malaysia, Singapore, UK and US</div>
+</div>
+
+<section id="services">
+  <h2>Everything you need to get found and get chosen</h2>
+  <p class="lead">Pick one service or combine them. Every project is shaped around your business and your budget.</p>
+  <div class="grid">
+    <div class="card reveal"><div class="ic">&#9635;</div><h3>New websites</h3><p>A clean, fast site with your services, prices or menu, reviews and location, plus one-tap WhatsApp, call and booking buttons.</p></div>
+    <div class="card reveal"><div class="ic">&#8635;</div><h3>Website redesigns</h3><p>Outdated site, a free Google Sites page or a dead link? We rebuild it to look modern, load fast and work properly on phones.</p></div>
+    <div class="card reveal"><div class="ic">&#9906;</div><h3>SEO and Google ranking</h3><p>Keyword research, on-page SEO, page speed and local search, so people searching for what you do in your area find you first.</p></div>
+    <div class="card reveal"><div class="ic">&#9733;</div><h3>Google Business Profile</h3><p>Set up and optimise your Google Maps listing with the right categories, photos, hours and a plan to collect more reviews.</p></div>
+    <div class="card reveal"><div class="ic">&#9783;</div><h3>QR menus that bring diners back</h3><p>For restaurants and cafes: a live menu on every table, with a WhatsApp opt-in so guests get a thank-you and a return offer after they leave.</p></div>
+    <div class="card reveal"><div class="ic">&#9651;</div><h3>3D walkthroughs</h3><p>Turn a floor plan into a realistic 3D walkthrough video for property listings, renovations and interior projects.</p></div>
+  </div>
+</section>
+
+<div class="offer reveal">
+  <h2>See your new homepage before you spend a cent</h2>
+  <p>Tell us your business name and what you do. We'll design a homepage concept for you, shown on desktop and mobile, so you can decide with your own eyes. No obligation.</p>
+  <a class="btn" href="#contact">Request my free concept</a>
+</div>
+
+<section id="how">
+  <h2>How it works</h2>
+  <p class="lead">Simple, clear and quick. Most websites usually go live within one to two weeks.</p>
+  <div class="steps">
+    <div class="step reveal"><b>1</b><h3>Free concept</h3><p>We study your business and competitors, then send you a homepage design made for you.</p></div>
+    <div class="step reveal"><b>2</b><h3>Build and refine</h3><p>Once you're happy, we build the full site with your content, photos and contact buttons, and refine it with you.</p></div>
+    <div class="step reveal"><b>3</b><h3>Launch and grow</h3><p>We put it live on your domain, connect Google, and help you keep improving with SEO and customer follow-ups.</p></div>
+  </div>
+</section>
+
+<section id="qr" style="background:#0D1424">
+  <div class="split">
+    <div>
+      <div class="tag">For restaurants and cafes</div>
+      <h2>Turn one-time diners into regulars</h2>
+      <p class="lead" style="margin-bottom:20px">A QR code on each table opens your live menu. Guests can opt in with their WhatsApp number for a treat on their next visit, and hear from you after they leave.</p>
+      <ul class="list">
+        <li>Update dishes and daily offers anytime, no reprinting</li>
+        <li>Build your own list of customers who agreed to hear from you</li>
+        <li>Automatic thank-you and return offer the day after their visit</li>
+        <li>Reminders for new dishes, festive sets and events</li>
+      </ul>
+    </div>
+    <div class="phone reveal"><div class="screen">
+      <div class="bar">Your Restaurant<br><small style="font-weight:500;opacity:.85">Table 7 &middot; Menu</small></div>
+      <div class="gift"><b>&#127873; Get a free dessert on your next visit</b><br>Leave your WhatsApp number and we'll send it after your meal.</div>
+      <div class="row"><b>Chef's special</b><br><small>Changes daily</small></div>
+      <div class="row"><b>House favourite</b><br><small>Our best seller</small></div>
+      <div class="row"><b>Dessert of the week</b><br><small>To finish</small></div>
+    </div></div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <h2>Questions</h2>
+  <p class="lead">Can't find your answer? Just email us.</p>
+  <details><summary>How much does a website cost?</summary><p>It depends on what you need. We shape every project around your budget, from a simple one-page site to a full website with booking and online ordering. Ask for a free concept and we'll give you a clear quote with it.</p></details>
+  <details><summary>Do I need to have a website already?</summary><p>No. We build new sites from scratch, and we also rebuild outdated sites, free Google Sites pages and Facebook-only businesses.</p></details>
+  <details><summary>Can I update the website myself?</summary><p>Yes. We set it up so you can change text, prices, photos and menus easily, and we're here if you'd rather we handle it.</p></details>
+  <details><summary>Do you work with businesses outside Malaysia?</summary><p>Yes. We work fully online with businesses in Malaysia, Singapore, the UK and the US.</p></details>
+  <details><summary>How long does it take?</summary><p>The free concept usually takes two to three working days. Most websites go live within one to two weeks after you approve the design.</p></details>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <div>
+      <h2>Get your free homepage concept</h2>
+      <p class="lead">Send us your business name, what you do and where you are. We usually reply within one working day.</p>
+      <p style="color:var(--muted)">Email: <a href="mailto:web24page@gmail.com" style="color:var(--accent)">web24page@gmail.com</a></p>
+    </div>
+    <form id="f">
+      <input id="n" placeholder="Your name" required>
+      <input id="b" placeholder="Business name" required>
+      <input id="w" placeholder="Current website or Facebook page (if any)">
+      <select id="s"><option>New website</option><option>Website redesign</option><option>SEO and Google ranking</option><option>Google Business Profile</option><option>QR menu system</option><option>3D walkthrough</option><option>Not sure yet</option></select>
+      <textarea id="m" placeholder="Tell us a little about your business"></textarea>
+      <button type="submit">Request my free concept</button>
+    </form>
+  </div>
+</section>
+
+<footer>&copy; 2026 TechVault. Websites, SEO and customer growth for small businesses. &middot; <a href="mailto:web24page@gmail.com">web24page@gmail.com</a></footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+var v=function(i){return document.getElementById(i).value};
+var body='Name: '+v('n')+'\nBusiness: '+v('b')+'\nWebsite: '+v('w')+'\nService: '+v('s')+'\n\n'+v('m');
+location.href='mailto:web24page@gmail.com?subject='+encodeURIComponent('Free concept request: '+v('b'))+'&body='+encodeURIComponent(body);});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
